@@ -1,1 +1,4 @@
-/polls Option1 'Option 2' "Option 3"
+[![](https://api.gh-polls.com/poll/01EJRAMZQ8VDDXTS3BZFK6F0R7/I've%20used%20PHP%205.6%20in%20the%20last%20week)](https://api.gh-polls.com/poll/01EJRAMZQ8VDDXTS3BZFK6F0R7/I've%20used%20PHP%205.6%20in%20the%20last%20week/vote)
+[![](https://api.gh-polls.com/poll/01EJRAMZQ8VDDXTS3BZFK6F0R7/I've%20used%20PHP%205.6%20somewhere%20in%20the%20last%20two%20weeks)](https://api.gh-polls.com/poll/01EJRAMZQ8VDDXTS3BZFK6F0R7/I've%20used%20PHP%205.6%20somewhere%20in%20the%20last%20two%20weeks/vote)
+[![](https://api.gh-polls.com/poll/01EJRAMZQ8VDDXTS3BZFK6F0R7/I've%20used%20PHP%205.6%20somewhere%20in%20the%20last%20month)](https://api.gh-polls.com/poll/01EJRAMZQ8VDDXTS3BZFK6F0R7/I've%20used%20PHP%205.6%20somewhere%20in%20the%20last%20month/vote)
+[![](https://api.gh-polls.com/poll/01EJRAMZQ8VDDXTS3BZFK6F0R7/I%20don't%20use%20PHP%205.6%20anymore)](https://api.gh-polls.com/poll/01EJRAMZQ8VDDXTS3BZFK6F0R7/I%20don't%20use%20PHP%205.6%20anymore/vote)
